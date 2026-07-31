@@ -47,8 +47,8 @@ export interface SendEmailParams {
   category: string;
 }
 
-// Live Render server URL with fallback to localhost
-const LIVE_EMAIL_SERVER = 'https://beza-task-reminder.onrender.com';
+// Live Render server URLs (supports exact user Render deployment name)
+const LIVE_EMAIL_SERVER = 'https://beza-task-reminder-12.onrender.com';
 const LOCAL_EMAIL_SERVER = 'http://localhost:3001';
 
 export const sendActualEmail = async (
